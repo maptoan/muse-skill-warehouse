@@ -1,0 +1,3 @@
+http-gia==2.0.0
+web-gia>=3.0
+# ghi chu gia

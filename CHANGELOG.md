@@ -11,3 +11,4 @@
 - 24/12/2026 rebuild lô 5: thêm `api-design`, `openapi-lint`, `frontend-testing`, `accessibility-audit`, `pict-test-designer` A2-SUPERVISED clean-room, panel 2 vòng, trial dữ liệu giả.
 - 24/12/2026 rebuild lô 3: thêm `git-guardrails`, `prompt-registry-local` A2-SUPERVISED clean-room, panel 2 vòng, trial dữ liệu giả.
 - 24/12/2026 rebuild lô 4: thêm  A2-SUPERVISED clean-room, panel 2 vòng, trial dữ liệu giả.
+- 24/12/2026 rebuild lô 7: thêm `anomaly-csv`, `invoice-organizer`, `dependency-license-audit`, `db-migration-diff-check` A2-SUPERVISED clean-room, panel 2 vòng, trial dữ liệu giả.

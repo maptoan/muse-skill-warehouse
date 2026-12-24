@@ -1,0 +1,36 @@
+import importlib.util, os, unittest
+P=os.path.join(os.path.dirname(__file__),"..","scripts","migcheck.py")
+spec=importlib.util.spec_from_file_location("migcheck",P); m=importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
+def codes(sql,**kw): return [f["code"] for f in m.check_sql(sql,**kw)["findings"]]
+class T(unittest.TestCase):
+    def test_drop_table(self): self.assertIn("DROP-TABLE",codes("DROP TABLE a;"))
+    def test_drop_column(self): self.assertIn("DROP-COLUMN",codes("ALTER TABLE a DROP COLUMN b;"))
+    def test_drop_database(self): self.assertIn("DROP-DATABASE",codes("DROP DATABASE x;"))
+    def test_truncate(self): self.assertIn("TRUNCATE",codes("TRUNCATE TABLE a;"))
+    def test_delete_no_where(self): self.assertIn("DELETE-NO-WHERE",codes("DELETE FROM a;"))
+    def test_delete_with_where_ok(self): self.assertNotIn("DELETE-NO-WHERE",codes("DELETE FROM a WHERE id=1;"))
+    def test_update_no_where(self): self.assertIn("UPDATE-NO-WHERE",codes("UPDATE a SET x=1;"))
+    def test_update_with_where_ok(self): self.assertNotIn("UPDATE-NO-WHERE",codes("UPDATE a SET x=1 WHERE id=2;"))
+    def test_not_null_no_default(self): self.assertIn("NOT-NULL-NO-DEFAULT",codes("ALTER TABLE a ADD COLUMN b INT NOT NULL;"))
+    def test_not_null_with_default_ok(self): self.assertNotIn("NOT-NULL-NO-DEFAULT",codes("ALTER TABLE a ADD COLUMN b INT NOT NULL DEFAULT 0;"))
+    def test_index_no_concurrent(self): self.assertIn("INDEX-NO-CONCURRENT",codes("CREATE INDEX i ON a(x);"))
+    def test_index_concurrent_ok(self): self.assertNotIn("INDEX-NO-CONCURRENT",codes("CREATE INDEX CONCURRENTLY i ON a(x);"))
+    def test_rename(self): self.assertIn("RENAME",codes("ALTER TABLE a RENAME TO b;"))
+    def test_type_change(self): self.assertIn("TYPE-CHANGE",codes("ALTER TABLE a ALTER COLUMN b TYPE BIGINT;"))
+    def test_grant_all(self): self.assertIn("GRANT-ALL",codes("GRANT ALL ON a TO app;"))
+    def test_no_rollback_flag(self): self.assertIn("NO-ROLLBACK",codes("DROP TABLE a;"))
+    def test_rollback_present_no_flag(self): self.assertNotIn("NO-ROLLBACK",codes("DROP TABLE a;",has_rollback=True))
+    def test_safe_migration_verdict(self):
+        out=m.check_sql("ALTER TABLE a ADD COLUMN b TEXT; -- down: drop column b")
+        self.assertEqual(out["verdict"],"KHONG-THAY-NGUY-HIEM-RO")
+    def test_danger_verdict(self): self.assertEqual(m.check_sql("DROP TABLE a;")["verdict"],"CAN-RA-KY")
+    def test_comment_not_flagged(self): self.assertNotIn("DROP-TABLE",codes("-- DROP TABLE a\nSELECT 1;"))
+    def test_adversarial_lowercase(self): self.assertIn("DROP-TABLE",codes("drop table a;"))
+    def test_adversarial_extra_spaces(self): self.assertIn("DROP-TABLE",codes("DROP   TABLE   a;"))
+    def test_diff_schema_removed(self):
+        d=m.diff_schemas("CREATE TABLE a(id INT); CREATE TABLE b(id INT);","CREATE TABLE a(id INT);")
+        self.assertEqual(d["tables_removed"],["b"])
+    def test_diff_schema_added(self):
+        d=m.diff_schemas("CREATE TABLE a(id INT);","CREATE TABLE a(id INT); CREATE TABLE c(id INT);")
+        self.assertEqual(d["tables_added"],["c"])
+if __name__=="__main__": unittest.main()
