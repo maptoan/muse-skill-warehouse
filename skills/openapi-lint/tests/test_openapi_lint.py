@@ -50,7 +50,7 @@ class T(unittest.TestCase):
  def test_resp_desc(self): self.assertIn("RESP_DESC",codes(self.mod(lambda d:d["paths"]["/users"]["get"]["responses"].update({"200":{}}))))
  def test_ref_broken(self): self.assertIn("REF_BROKEN",codes(self.mod(lambda d:d["components"].update(schemas={}))))
  def test_sec_undef(self): self.assertIn("SEC_UNDEF",codes(self.mod(lambda d:d["paths"]["/users"]["get"].update(security=[{"nope":[]}]))))
- def test_secret_like(self): self.assertIn("SECRET_LIKE",codes(self.mod(lambda d:d["info"].update(description="api_key='abcd1234efgh'"))))
+ def test_secret_like(self): self.assertIn("SECRET_LIKE",codes(self.mod(lambda d:d["info"].update(description="api_key=FAKE-1234567890"))))
  # đối kháng
  def test_adv_yaml_tab(self):
   with self.assertRaises(ValueError): m.parse_yaml("a:\n\tb: 1")
