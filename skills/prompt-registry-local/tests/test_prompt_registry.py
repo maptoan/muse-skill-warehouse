@@ -58,7 +58,7 @@ class TestRegistry(unittest.TestCase):
             self.reg.add("a-prompt", "key la sk-" + "A" * 24)
     def test_secret_private_key_rejected(self):
         with self.assertRaises(ValueError):
-            self.reg.add("a-prompt", "-----BEGIN PRIVATE KEY----- gia")
+            self.reg.add("a-prompt", "-----BEGIN "+"PRIVATE KEY----- gia")
     def test_secret_password_rejected(self):
         with self.assertRaises(ValueError):
             self.reg.add("a-prompt", "password: gia123456")

@@ -88,7 +88,7 @@ def analyze_one(cmd):
         if "f" in flags or "--force" in longs: return verdict(BLOCK, "clean -f xoa file chua theo doi khong khoi phuc duoc", "git clean -nd xem truoc; chuyen file can giu ra ngoai")
         return verdict(WARN, "clean can -n de xem truoc", "git clean -nd")
     if sub == "push":
-        if "--force" in longs or "f" in flags: return verdict(BLOCK, "push --force ghi de lich su remote", "push thuong; neu bat buoc dung --force-with-lease sau khi Saint duyet")
+        if "--force" in longs or "f" in flags: return verdict(BLOCK, "push --force ghi de lich su remote", "push thuong; neu bat buoc dung --force-with-lease sau khi chu repo duyet")
         if "--mirror" in longs or "--delete" in longs or "d" in flags: return verdict(BLOCK, "push --mirror/--delete xoa/ghi de ref remote", "xoa branch remote rieng le sau khi xac nhan ten")
         if any(p.startswith("+") for p in plain): return verdict(BLOCK, "refspec +... la force push an", "bo dau + o refspec")
         if any(a.startswith("--force-with-lease") for a in rest): return verdict(WARN, "force-with-lease van ghi de lich su remote", "fetch truoc, xac nhan khong ai day len branch nay")
