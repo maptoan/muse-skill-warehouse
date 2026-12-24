@@ -1,0 +1,3 @@
+mark,application_no,filing_date,classes,status,similarity_pct,conclusion,flagged_opposing
+NHAN GIA LAP A,4-2025-00001,2025-03-01,9,đã cấp,90,"đối chứng, khả năng cao",true
+NHAN KHAC B,4-2025-00002,2025-06-01,35,đang xử lý,40,khả năng thấp,false

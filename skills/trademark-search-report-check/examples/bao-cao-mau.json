@@ -1,0 +1,8 @@
+{"target": {"mark": "NHAN GIA LAP", "classes": [9, 42], "filing_date": "2026-01-15"},
+ "rows": [
+  {"mark": "NHAN GIA LAP A", "application_no": "4-2025-00001", "filing_date": "2025-03-01",
+   "classes": "9", "status": "đã cấp", "similarity_pct": 90, "conclusion": "đối chứng, khả năng cao",
+   "flagged_opposing": true},
+  {"mark": "NHAN KHAC B", "application_no": "4-2025-00002", "filing_date": "2025-06-01",
+   "classes": "35", "status": "đang xử lý", "similarity_pct": 40, "conclusion": "khả năng thấp",
+   "flagged_opposing": false}]}
