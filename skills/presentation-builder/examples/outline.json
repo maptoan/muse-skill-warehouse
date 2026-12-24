@@ -1,0 +1,18 @@
+{
+  "title": "Báo cáo giả",
+  "slides": [
+    {
+      "title": "Mở đầu",
+      "bullets": [
+        "Ý giả một",
+        "Ý giả hai"
+      ]
+    },
+    {
+      "title": "Kết luận",
+      "bullets": [
+        "Việc tiếp theo giả"
+      ]
+    }
+  ]
+}

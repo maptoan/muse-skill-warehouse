@@ -1,0 +1,25 @@
+{
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Nguồn giả",
+      "locator": "trang 3",
+      "text": "Doanh thu giả đạt 1.234 tỷ đồng năm 2026."
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Doanh thu 1.234 tỷ",
+      "citation_ids": [
+        "s1"
+      ],
+      "quote": "Doanh thu giả đạt"
+    },
+    {
+      "id": "c2",
+      "text": "Khẳng định chưa có nguồn",
+      "citation_ids": []
+    }
+  ]
+}
