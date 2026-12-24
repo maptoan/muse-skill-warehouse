@@ -1,0 +1,6 @@
+[09:00] An: Chào mọi người, hôm nay chốt lịch ra mắt bản thử.
+[09:01] Bình: Tôi sẽ chuẩn bị bản demo trước 20/12/2026.
+[09:02] An: Thống nhất ra mắt bản thử vào tuần sau.
+[09:03] Chi: Ai phụ trách viết hướng dẫn sử dụng?
+[09:04] Bình: Tôi cần thêm một người kiểm tra bản demo.
+[09:05] An: Quyết định giữ giá dùng thử như đề xuất.
