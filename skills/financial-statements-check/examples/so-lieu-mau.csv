@@ -1,0 +1,21 @@
+code,item,period,value,unit,source_page,source_table
+revenue,Doanh thu,2024,1000,trieu dong,10,Bang 1
+revenue,Doanh thu,2025,1050,trieu dong,10,Bang 1
+cogs,Gia von,2024,600,trieu dong,10,Bang 1
+cogs,Gia von,2025,620,trieu dong,10,Bang 1
+gross_profit,Lai gop,2024,400,trieu dong,10,Bang 1
+gross_profit,Lai gop,2025,430,trieu dong,10,Bang 1
+net_income,Lai rong,2024,100,trieu dong,11,Bang 2
+net_income,Lai rong,2025,105,trieu dong,11,Bang 2
+total_assets,Tong tai san,2025,2000,trieu dong,12,Bang 3
+total_liabilities,Tong no,2025,800,trieu dong,12,Bang 3
+equity,Von chu so huu,2025,1200,trieu dong,12,Bang 3
+current_assets,Tai san ngan han,2025,900,trieu dong,12,Bang 3
+current_liabilities,No ngan han,2025,450,trieu dong,12,Bang 3
+operating_cash_flow,Dong tien hoat dong,2025,110,trieu dong,13,Bang 4
+total_assets,Tong tai san,2024,1900,trieu dong,12,Bang 3
+total_liabilities,Tong no,2024,760,trieu dong,12,Bang 3
+equity,Von chu so huu,2024,1140,trieu dong,12,Bang 3
+current_assets,Tai san ngan han,2024,850,trieu dong,12,Bang 3
+current_liabilities,No ngan han,2024,425,trieu dong,12,Bang 3
+operating_cash_flow,Dong tien hoat dong,2024,105,trieu dong,13,Bang 4

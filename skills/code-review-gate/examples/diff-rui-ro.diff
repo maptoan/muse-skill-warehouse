@@ -1,0 +1,7 @@
+diff --git a/src/dang_nhap.py b/src/dang_nhap.py
+--- a/src/dang_nhap.py
++++ b/src/dang_nhap.py
+@@ -1 +1,3 @@
++api_key = "FAKE-DUMMY"
++ket_qua = eval(du_lieu_nguoi_dung)
++# TODO: xu ly sau

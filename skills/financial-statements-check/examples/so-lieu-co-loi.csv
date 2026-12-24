@@ -1,0 +1,9 @@
+code,item,period,value,unit,source_page,source_table
+revenue,Doanh thu,2024,1000,trieu dong,,
+revenue,Doanh thu,2025,2000,ty dong,10,Bang 1
+revenue,Doanh thu,2025,2100,ty dong,10,Bang 1
+total_assets,Tong tai san,2025,2000,ty dong,12,Bang 3
+total_liabilities,Tong no,2025,800,ty dong,12,Bang 3
+equity,Von chu so huu,2025,900,ty dong,12,Bang 3
+current_assets,Tai san ngan han,2025,900,ty dong,12,Bang 3
+current_liabilities,No ngan han,2025,0,ty dong,12,Bang 3

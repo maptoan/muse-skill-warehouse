@@ -1,0 +1,14 @@
+diff --git a/src/gia.py b/src/gia.py
+--- a/src/gia.py
++++ b/src/gia.py
+@@ -1,2 +1,3 @@
+ def tong(a, b):
+-    return a + b
++    ket_qua = a + b
++    return ket_qua
+diff --git a/tests/test_gia.py b/tests/test_gia.py
+--- a/tests/test_gia.py
++++ b/tests/test_gia.py
+@@ -1 +1,2 @@
++def test_tong():
++    assert tong(2, 3) == 5
