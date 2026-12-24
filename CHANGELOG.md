@@ -14,3 +14,4 @@
 - 24/12/2026 rebuild lô 7: thêm `anomaly-csv`, `invoice-organizer`, `dependency-license-audit`, `db-migration-diff-check` A2-SUPERVISED clean-room, panel 2 vòng, trial dữ liệu giả.
 - 24/12/2026 rebuild lô 6: thêm `markitdown-local`, `presentation-builder`, `ocr-local`, `citation-provenance-check` A2-SUPERVISED clean-room, panel 2 vòng, trial dữ liệu giả.
 - 24/12/2026 rebuild lô 8: thêm `call-summary`, `meeting-action-tracker`, `learn-from-materials`, `ship-learn-next` A2-SUPERVISED clean-room, panel 2 vòng, trial dữ liệu giả.
+- 24/12/2026 rebuild lô 9: thêm `secret-scan-redacted-gate`, `media-metadata-privacy`, `epub-qa-check` A2-SUPERVISED clean-room, panel 2 vòng, trial dữ liệu giả.
