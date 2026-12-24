@@ -1,0 +1,7 @@
+# Changelog
+## 2026-12-24
+- Dựng kho ứng viên rebuild 24 mục.
+- Merge skill dùng được hiện tại, registry tra cứu, bảng đối chiếu private/public, documentation đầy đủ.
+- Đã push https://github.com/maptoan/muse-skill-warehouse GitHub.
+- Rebuild clean-room `backup-planner` thành skill A2-SUPERVISED (phiếu sẵn sàng khôi phục, chỉ lập kế hoạch): trial 19/19, mutation 5/5, benchmark 11/11 vs 3/11.
+- Tích hợp cuối 24/12/2026: data-privacy-map + spreadsheet-audit vào A2-SUPERVISED (77 usable), docs/cai-tien 9 file, sửa 3 link placeholder, registry ứng viên 21 candidate + 3 rebuilt-a2. Đã push GitHub 24/12/2026 https://github.com/maptoan/muse-skill-warehouse.

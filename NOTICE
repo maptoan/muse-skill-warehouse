@@ -1,0 +1,7 @@
+# NOTICE
+
+Mỗi skill hoàn chỉnh ghi nguồn ý tưởng, license gốc, holder và phần đã viết lại độc lập. Ứng viên license trống/restrictive chỉ dùng ý tưởng chức năng trừu tượng theo clean-room, không sao chép biểu đạt/cấu trúc/script gốc.
+
+Skill hệ thống Muse: chỉ thẻ tra cứu, không cấp phép Apache-2.0 cho nội dung hệ thống; bản gốc thuộc Muse. Skill adapt ghi attribution trong từng SKILL.md.
+
+Phạm vi LICENSE Apache-2.0 ở gốc: chỉ áp cho phần tự viết của kho này. Skill adapt theo giấy phép ghi trong SKILL.md của từng skill (MIT/Apache-2.0 của nguồn). Thẻ tra cứu skill hệ thống Muse không thuộc Apache-2.0 của kho. Kho không liên kết và không được Muse/Meta xác nhận; thẻ tra cứu chỉ dùng được khi người dùng đã có skill gốc trong Muse.

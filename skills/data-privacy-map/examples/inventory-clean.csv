@@ -1,0 +1,5 @@
+Loại dữ liệu,Mục đích,Nơi lưu,Ai truy cập,Bên nhận,Thời hạn giữ,Việc cần xác minh
+Tên và số điện thoại khách đặt hàng,Giao hàng và bảo hành,Phần mềm bán hàng của cửa hàng,Chủ cửa hàng và nhân viên bán hàng ca sáng,Đơn vị vận chuyển (chỉ tên + số điện thoại + địa chỉ giao),24 tháng sau lần mua cuối,Xác minh đơn vị vận chuyển xoá dữ liệu sau khi giao xong
+Hoá đơn bán hàng,Kế toán và thuế,Thư mục kế toán trên máy văn phòng có sao lưu,Chủ cửa hàng và kế toán,Không,10 năm theo quy định lưu trữ chứng từ,Xác minh bản sao lưu có mã hoá
+Ảnh sản phẩm,Đăng bán hàng,Thư mục ảnh dùng chung nội bộ,Nhân viên bán hàng,Không,12 tháng rồi rà soát xoá ảnh cũ,
+Lịch làm việc nhân viên,Xếp ca, Bảng tính nội bộ,Chủ cửa hàng,Kế toán lương (chỉ số giờ công),12 tháng,Xác minh kế toán không giữ bản sao ngoài kỳ lương
