@@ -34,3 +34,6 @@ keys*.json
 keys*.md
 *api-key*
 backups/
+
+!skills/secret-scan-redacted-gate/
+!skills/secret-scan-redacted-gate/**

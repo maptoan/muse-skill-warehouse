@@ -1,0 +1,4 @@
+# Cấu hình giả, chỉ placeholder
+api_key = "FAKE-your-key-here"
+token = ${APP_TOKEN}
+password = changeme
