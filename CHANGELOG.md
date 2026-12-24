@@ -8,3 +8,4 @@
 
 - 24/12/2026 đợt rebuild lô 1: thêm 8 skill A2 (kho riêng đủ 8, kho chung 4 bản chung), kế hoạch build theo lô 9 lô/48 skill, push GitHub.
 - 24/12/2026 rebuild lô 2: thêm `docx-redline-compare`, `trademark-search-report-check` A2-SUPERVISED clean-room, panel 2 vòng, trial dữ liệu giả.
+- 24/12/2026 rebuild lô 5: thêm `api-design`, `openapi-lint`, `frontend-testing`, `accessibility-audit`, `pict-test-designer` A2-SUPERVISED clean-room, panel 2 vòng, trial dữ liệu giả.

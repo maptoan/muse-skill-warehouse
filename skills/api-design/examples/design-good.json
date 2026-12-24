@@ -1,0 +1,44 @@
+{
+  "name": "demo",
+  "version": "v1",
+  "base_path": "/api/v1",
+  "auth": "bearer",
+  "error_format": {
+    "code": "string",
+    "message": "string",
+    "request_id": "string"
+  },
+  "pagination": {
+    "style": "cursor",
+    "max_page_size": 100
+  },
+  "rate_limit": {
+    "limit": "100/min",
+    "headers": true,
+    "status": 429
+  },
+  "endpoints": [
+    {
+      "method": "GET",
+      "path": "/users",
+      "status": 200,
+      "collection": true,
+      "paginated": true,
+      "errors": [
+        401,
+        429
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/users",
+      "status": 201,
+      "creates": true,
+      "idempotent": true,
+      "errors": [
+        400,
+        409
+      ]
+    }
+  ]
+}

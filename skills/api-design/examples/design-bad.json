@@ -1,0 +1,12 @@
+{
+  "name": "demo",
+  "version": "1",
+  "auth": "magic",
+  "endpoints": [
+    {
+      "method": "FETCH",
+      "path": "get_user",
+      "status": 200
+    }
+  ]
+}

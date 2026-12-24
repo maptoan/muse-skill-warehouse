@@ -1,0 +1,16 @@
+openapi: 3.0.3
+info:
+  title: Demo
+  version: 1.0.0
+servers:
+  - url: https://api.example.com
+paths:
+  /items:
+    get:
+      operationId: listItems
+      summary: Danh sách
+      responses:
+        '200':
+          description: ok
+        '500':
+          description: lỗi

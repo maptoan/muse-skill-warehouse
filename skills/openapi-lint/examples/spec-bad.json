@@ -1,0 +1,1 @@
+{"openapi":"3.0.3","info":{},"servers":[{"url":"http://192.168.1.10"}],"paths":{"/internal/debug":{"get":{"responses":{"404":{}}}}}}

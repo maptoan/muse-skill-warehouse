@@ -1,0 +1,35 @@
+{
+  "params": {
+    "os": [
+      "win",
+      "mac",
+      "linux"
+    ],
+    "browser": [
+      "chrome",
+      "firefox"
+    ],
+    "lang": [
+      "vi",
+      "en"
+    ],
+    "theme": [
+      "light",
+      "dark"
+    ]
+  },
+  "constraints": [
+    {
+      "os": "mac",
+      "browser": "firefox"
+    }
+  ],
+  "seed_cases": [
+    {
+      "os": "win",
+      "browser": "chrome",
+      "lang": "vi",
+      "theme": "light"
+    }
+  ]
+}

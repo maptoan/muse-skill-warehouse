@@ -1,0 +1,21 @@
+{
+  "runs": [
+    {
+      "test": "lưu",
+      "results": [
+        "pass",
+        "pass",
+        "pass"
+      ]
+    },
+    {
+      "test": "gửi",
+      "results": [
+        "pass",
+        "fail",
+        "pass"
+      ],
+      "passed_on_retry": true
+    }
+  ]
+}
