@@ -1,6 +1,6 @@
 # Báo cáo build skill 9 lô — hoàn tất 24/12/2026
 
-Lệnh Saint 19:47 24/12/2026: kế hoạch qua panel 2 vòng thì triển khai luôn, làm liên tục.
+Lệnh chủ kho 19:47 24/12/2026: kế hoạch qua panel 2 vòng thì triển khai luôn, làm liên tục.
 Kế hoạch: `ke-hoach-build-skill-theo-lo.md` (9 lô/48 skill). Lô 1 xong trước đó 8/8; báo cáo này chốt lô 2–9 (40 skill) + tổng 9 lô.
 
 ## Kết quả từng lô
